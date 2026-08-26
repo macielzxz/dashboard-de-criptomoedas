@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 4rem 1.5rem;
+  background: #14161a;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  color: #e9e7e0;
+}
+
+.dashboard {
+  width: 100%;
+  max-width: 520px;
+  background: #1c1f24;
+  border: 1px solid #2b2f36;
+  border-radius: 6px;
+  padding: 1.75rem 1.75rem 1.25rem;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.4rem;
+  font-weight: 400;
+  margin: 0 0 0.2rem;
+}
+
+.subtitle {
+  font-size: 0.78rem;
+  color: #8a8f98;
+  margin: 0;
+  font-family: 'Courier New', monospace;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  color: #8a8f98;
+  font-family: 'Courier New', monospace;
+  white-space: nowrap;
+  padding-top: 4px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #c9a63c;
+  flex-shrink: 0;
+}
+
+.dot.connected {
+  background: #3ecf8e;
+  box-shadow: 0 0 0 0 rgba(62, 207, 142, 0.6);
+  animation: pulse 2s infinite;
+}
+
+.dot.disconnected {
+  background: #d9534f;
+  animation: none;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(62, 207, 142, 0.5); }
+  70% { box-shadow: 0 0 0 6px rgba(62, 207, 142, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(62, 207, 142, 0); }
+}
+
+.table-head {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6b7078;
+  padding: 0 4px 8px;
+  border-bottom: 1px solid #2b2f36;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  align-items: center;
+  padding: 12px 4px;
+  border-bottom: 1px solid #24272d;
+  transition: background 0.4s ease;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+li.flash-up {
+  background: rgba(62, 207, 142, 0.08);
+}
+
+li.flash-down {
+  background: rgba(217, 83, 79, 0.08);
+}
+
+.coin-name {
+  display: flex;
+  flex-direction: column;
+}
+
+.coin-symbol {
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.coin-pair {
+  font-size: 0.7rem;
+  color: #6b7078;
+  font-family: 'Courier New', monospace;
+}
+
+.coin-price {
+  font-family: 'Courier New', monospace;
+  font-size: 0.95rem;
+}
+
+.coin-change {
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.coin-change.up {
+  color: #3ecf8e;
+}
+
+.coin-change.down {
+  color: #d9534f;
+}
+
+.last-update {
+  margin: 1rem 0 0;
+  font-size: 0.7rem;
+  color: #6b7078;
+  text-align: right;
+  font-family: 'Courier New', monospace;
+}

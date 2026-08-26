@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard de Criptomoedas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="dashboard">
+    <header>
+      <div>
+        <h1>Dashboard de Criptomoedas</h1>
+        <p class="subtitle">Preços em tempo real via WebSocket (Binance)</p>
+      </div>
+      <div class="status" id="status">
+        <span class="dot" id="dot"></span>
+        <span id="status-text">conectando...</span>
+      </div>
+    </header>
+
+    <div class="table-head">
+      <span>Moeda</span>
+      <span>Preço (USDT)</span>
+      <span>Variação 24h</span>
+    </div>
+
+    <ul id="coin-list"></ul>
+
+    <p class="last-update" id="last-update"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
